@@ -18,3 +18,4 @@ Educational 16-round SP-network cipher CLI in Python with PBKDF2 key derivation 
 Run the interactive demo with default text:
 ```bash
 python3 cipher.py --demo
+python3 cipher.py --demo --text "Secret DevSecOps payload 2026"
